@@ -1,0 +1,19 @@
+[package]
+name = "rust-xml"
+description = "First-party XML library for Notepad++++: parsing, DOM, serialization, and XPath (pugixml replacement)"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["notepad-plus-plus-plus-plus"]
+categories = ["text-processing"]
+
+[lints]
+workspace = true
+
+[dependencies]
+
+[[bench]]
+name = "timings"
+harness = false
